@@ -1,0 +1,28 @@
+{
+    "name": "AccelByte.CrashReporter",
+    "references": [
+        "AccelByte.CrashReporter.AndroidHandler"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "WindowsStandalone64",
+        "Android",
+        "iOS"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!UNITY_SERVER"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.accelbyte.unitysdk",
+            "expression": "0.0.0",
+            "define": "ACCELBYTE_UNITYSDK_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,8 @@
+<!--
+  Keeps ADT in IL2CPP builds. ADT starts from [RuntimeInitializeOnLoadMethod] hooks and the game's own code
+  usually never references an ADT type, so managed code stripping would otherwise remove these assemblies.
+-->
+<linker>
+  <assembly fullname="AccelByte.CrashReporter" preserve="all"/>
+  <assembly fullname="AccelByte.CrashReporter.AndroidHandler" preserve="all"/>
+</linker>

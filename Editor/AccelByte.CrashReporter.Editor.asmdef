@@ -1,0 +1,27 @@
+{
+    "name": "AccelByte.CrashReporter.Editor",
+    "rootNamespace": "",
+    "references": [
+        "AccelByte.CrashReporter",
+        "AccelByte.CrashReporter.Editor.ServerBuild"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!UNITY_SERVER"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.accelbyte.unitysdk",
+            "expression": "0.0.0",
+            "define": "ACCELBYTE_UNITYSDK_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}

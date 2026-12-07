@@ -1,0 +1,32 @@
+{
+  "name": "com.accelbyte.crashreporter",
+  "displayName": "AccelByte Crash Reporter",
+  "version": "3.1.0",
+  "unity": "2021.3",
+  "description": "AccelByte Crash Reporter.\nADT offers a suite of essential tools that developers use to efficiently capture and analyze game crashes, and monitor the performance of all key game systems. This ensures that newly developed game features are not having a detrimental impact on the game.",
+  "documentationUrl": "https://docs.accelbyte.io/development-toolkit/",
+  "changelogUrl": "https://docs.accelbyte.io/development-toolkit/release-notes/",
+  "keywords": [
+    "sdk",
+    "crashreporter",
+    "crash-reporter",
+    "crash-reporter-service",
+    "performance-reporter",
+    "performance-reporter-service"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Accelbyte",
+    "email": "blackbox-support@accelbyte.net",
+    "url": "https://accelbyte.io/accelbyte-development-toolkit"
+  },
+  "homepage": "https://accelbyte.io",
+  "bugs": {
+    "url": "https://github.com/AccelByte",
+    "email": "blackbox-support@accelbyte.net"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AccelByte"
+  }
+}
