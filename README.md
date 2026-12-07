@@ -4,7 +4,7 @@ AGS Crash Reporter is a Unity package (`com.accelbyte.crashreporter`) that sends
 
 ## Supported platforms
 
-Windows (x86_64), Android (arm64-v8a), iOS.
+Windows (x86_64), Android (arm64-v8a).
 
 ## Supported Unity
 
